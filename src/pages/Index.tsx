@@ -1,13 +1,22 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import { useState } from 'react';
+import { LanguageProvider } from '@/contexts/LanguageContext';
+import Navbar from '@/components/Navbar';
+import LandingPage from '@/components/LandingPage';
+import AssessmentWizard from '@/components/AssessmentWizard';
+import ChatBot from '@/components/ChatBot';
 
 const Index = () => {
+  const [page, setPage] = useState<'home' | 'assess'>('home');
+
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
+    <LanguageProvider>
+      <div className="min-h-screen bg-background">
+        <Navbar onNavigate={setPage} currentPage={page} />
+        {page === 'home' && <LandingPage onStartAssessment={() => setPage('assess')} />}
+        {page === 'assess' && <AssessmentWizard onGoHome={() => setPage('home')} />}
+        <ChatBot />
       </div>
-    </div>
+    </LanguageProvider>
   );
 };
 
