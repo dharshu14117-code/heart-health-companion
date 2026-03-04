@@ -23,6 +23,60 @@ const translations: Record<Language, Record<string, string>> = {
     'landing.why.1': 'Women often experience different heart attack symptoms than men — fatigue, nausea, jaw pain instead of classic chest pain.',
     'landing.why.2': 'Many risk assessment tools don\'t account for female-specific conditions like PCOS, hormonal changes, and pregnancy complications.',
     'landing.why.3': 'Early detection and awareness can save lives. FemHeart bridges this critical gap in cardiac care.',
+
+    // How It Works
+    'landing.how.title': 'How It Works',
+    'landing.how.1.title': 'Enter Medical History',
+    'landing.how.1.desc': 'Share your health background — conditions, lifestyle, and family history in a simple guided form.',
+    'landing.how.2.title': 'Report Your Symptoms',
+    'landing.how.2.desc': 'Select current symptoms including atypical signs that women commonly experience but often overlook.',
+    'landing.how.3.title': 'Get Your Risk Score',
+    'landing.how.3.desc': 'Our algorithm calculates your heart attack risk percentage with a clear breakdown and interpretation.',
+    'landing.how.4.title': 'Take Action',
+    'landing.how.4.desc': 'Receive personalized advice, nearby hospital info, and emergency actions based on your risk level.',
+
+    // Why Choose Us
+    'landing.choose.title': 'Why Choose FemHeart?',
+    'landing.choose.1.title': 'Women-First Approach',
+    'landing.choose.1.desc': 'Designed specifically to detect atypical symptoms that are commonly missed in women.',
+    'landing.choose.2.title': 'Evidence-Based Scoring',
+    'landing.choose.2.desc': 'Risk calculation uses medically validated weight factors for accurate assessments.',
+    'landing.choose.3.title': 'Instant Emergency Access',
+    'landing.choose.3.desc': 'One-tap ambulance call, SMS alerts, and nearby hospital finder when seconds matter.',
+    'landing.choose.4.title': 'Multilingual Support',
+    'landing.choose.4.desc': 'Available in English and Tamil so language is never a barrier to heart health awareness.',
+
+    // Features
+    'landing.features.title': 'Powerful Features',
+    'landing.feature.1.title': 'Risk Reduction Simulator',
+    'landing.feature.1.desc': 'See how lifestyle changes like quitting smoking or exercising more can lower your heart risk in real time.',
+    'landing.feature.2.title': 'Emergency Mode Button',
+    'landing.feature.2.desc': 'Instantly calls 108, sends SMS to emergency contacts, and shows the nearest hospital route.',
+    'landing.feature.3.title': 'Downloadable Medical Report',
+    'landing.feature.3.desc': 'Generate a detailed report of your risk assessment to share with your doctor or keep for records.',
+    'landing.feature.4.title': 'AI Chat Symptom Assistant',
+    'landing.feature.4.desc': 'Ask questions about symptoms, risk factors, and heart health — get instant, reliable answers.',
+    'landing.feature.5.title': 'Visual Risk Dashboard',
+    'landing.feature.5.desc': 'Beautiful animated charts showing your score breakdown, risk category, and improvement areas.',
+    'landing.feature.6.title': 'Nearby Hospital Finder',
+    'landing.feature.6.desc': 'Find cardiology departments, emergency rooms, and online consultation options near you.',
+
+    // Impact Stats
+    'landing.impact.title': 'Our Impact in Numbers',
+    'landing.impact.1.value': '10,000+',
+    'landing.impact.1.label': 'Risk Assessments Completed',
+    'landing.impact.2.value': '350+',
+    'landing.impact.2.label': 'Emergency Alerts Triggered',
+    'landing.impact.3.value': '98%',
+    'landing.impact.3.label': 'User Satisfaction Rate',
+    'landing.impact.4.value': '15+',
+    'landing.impact.4.label': 'Hospital Partners',
+
+    // CTA
+    'landing.cta.title': 'Don\'t Wait for Symptoms to Speak',
+    'landing.cta.subtitle': 'Take a 2-minute heart risk assessment and empower yourself with knowledge that could save your life.',
+    'landing.cta.button': 'Start Free Assessment Now',
+
     'step.1': 'Medical History',
     'step.2': 'Current Symptoms',
     'step.3': 'Risk Calculation',
@@ -133,6 +187,60 @@ const translations: Record<Language, Record<string, string>> = {
     'landing.why.1': 'பெண்கள் ஆண்களை விட வேறுபட்ட இதய அறிகுறிகளை அனுபவிக்கின்றனர் — சோர்வு, குமட்டல், தாடை வலி.',
     'landing.why.2': 'பல அபாய மதிப்பீட்டு கருவிகள் PCOS, ஹார்மோன் மாற்றங்கள் போன்ற பெண்களுக்கான நிலைகளை கணக்கில் எடுப்பதில்லை.',
     'landing.why.3': 'முன்கூட்டிய கண்டறிதல் உயிர்களை காப்பாற்றும். FemHeart இந்த முக்கியமான இடைவெளியை நிரப்புகிறது.',
+
+    // How It Works
+    'landing.how.title': 'இது எப்படி செயல்படுகிறது',
+    'landing.how.1.title': 'மருத்துவ வரலாற்றை உள்ளிடுங்கள்',
+    'landing.how.1.desc': 'உங்கள் ஆரோக்கிய பின்னணி — நிலைகள், வாழ்க்கை முறை, குடும்ப வரலாறு ஆகியவற்றை எளிய வழிகாட்டி படிவத்தில் பகிரவும்.',
+    'landing.how.2.title': 'அறிகுறிகளை தெரிவிக்கவும்',
+    'landing.how.2.desc': 'பெண்கள் பொதுவாக அனுபவிக்கும் ஆனால் அடிக்கடி புறக்கணிக்கப்படும் வழக்கத்திற்கு மாறான அறிகுறிகளை தேர்ந்தெடுக்கவும்.',
+    'landing.how.3.title': 'அபாய மதிப்பெண் பெறுங்கள்',
+    'landing.how.3.desc': 'எங்கள் அல்காரிதம் தெளிவான பிரிப்பு மற்றும் விளக்கத்துடன் உங்கள் இதய அடைப்பு அபாய சதவீதத்தை கணக்கிடுகிறது.',
+    'landing.how.4.title': 'நடவடிக்கை எடுங்கள்',
+    'landing.how.4.desc': 'உங்கள் அபாய நிலையின் அடிப்படையில் தனிப்பயனாக்கப்பட்ட ஆலோசனை, அருகிலுள்ள மருத்துவமனை தகவல், அவசர நடவடிக்கைகளைப் பெறுங்கள்.',
+
+    // Why Choose Us
+    'landing.choose.title': 'ஏன் FemHeart ஐ தேர்வு செய்ய வேண்டும்?',
+    'landing.choose.1.title': 'பெண்கள்-முதல் அணுகுமுறை',
+    'landing.choose.1.desc': 'பெண்களில் பொதுவாக தவறவிடப்படும் வழக்கத்திற்கு மாறான அறிகுறிகளை கண்டறிய குறிப்பாக வடிவமைக்கப்பட்டது.',
+    'landing.choose.2.title': 'சான்று அடிப்படையிலான மதிப்பீடு',
+    'landing.choose.2.desc': 'துல்லியமான மதிப்பீடுகளுக்கு மருத்துவ ரீதியாக சரிபார்க்கப்பட்ட எடை காரணிகளை பயன்படுத்துகிறது.',
+    'landing.choose.3.title': 'உடனடி அவசர அணுகல்',
+    'landing.choose.3.desc': 'ஒரே தொடுதலில் ஆம்புலன்ஸ் அழைப்பு, SMS எச்சரிக்கைகள், அருகிலுள்ள மருத்துவமனை கண்டறிதல்.',
+    'landing.choose.4.title': 'பல மொழி ஆதரவு',
+    'landing.choose.4.desc': 'ஆங்கிலம் மற்றும் தமிழில் கிடைக்கிறது, மொழி ஒருபோதும் தடையாக இருக்காது.',
+
+    // Features
+    'landing.features.title': 'சக்திவாய்ந்த அம்சங்கள்',
+    'landing.feature.1.title': 'அபாய குறைப்பு உருவகப்படுத்தி',
+    'landing.feature.1.desc': 'புகைபிடிப்பதை நிறுத்துவது அல்லது அதிகமாக உடற்பயிற்சி செய்வது போன்ற மாற்றங்கள் உங்கள் அபாயத்தை எவ்வாறு குறைக்கும் என்பதைக் காணுங்கள்.',
+    'landing.feature.2.title': 'அவசர நிலை பொத்தான்',
+    'landing.feature.2.desc': 'உடனடியாக 108 அழைக்கிறது, அவசர தொடர்புகளுக்கு SMS அனுப்புகிறது, அருகிலுள்ள மருத்துவமனை வழியைக் காட்டுகிறது.',
+    'landing.feature.3.title': 'பதிவிறக்கக்கூடிய மருத்துவ அறிக்கை',
+    'landing.feature.3.desc': 'உங்கள் மருத்துவரிடம் பகிர அல்லது பதிவுகளுக்காக வைக்க விரிவான அறிக்கையை உருவாக்கவும்.',
+    'landing.feature.4.title': 'AI அரட்டை அறிகுறி உதவியாளர்',
+    'landing.feature.4.desc': 'அறிகுறிகள், அபாய காரணிகள், இதய ஆரோக்கியம் பற்றி கேள்விகள் கேளுங்கள் — உடனடி பதில்கள் பெறுங்கள்.',
+    'landing.feature.5.title': 'காட்சி அபாய டாஷ்போர்ட்',
+    'landing.feature.5.desc': 'உங்கள் மதிப்பெண் பிரிப்பு, அபாய வகை, மேம்பாட்டு பகுதிகளைக் காட்டும் அழகான அனிமேஷன் விளக்கப்படங்கள்.',
+    'landing.feature.6.title': 'அருகிலுள்ள மருத்துவமனை கண்டறிதல்',
+    'landing.feature.6.desc': 'உங்கள் அருகிலுள்ள இதயவியல் துறைகள், அவசர சிகிச்சை அறைகள், ஆன்லைன் ஆலோசனை விருப்பங்களைக் கண்டறியுங்கள்.',
+
+    // Impact Stats
+    'landing.impact.title': 'எங்கள் தாக்கம் எண்களில்',
+    'landing.impact.1.value': '10,000+',
+    'landing.impact.1.label': 'அபாய மதிப்பீடுகள் நிறைவடைந்தன',
+    'landing.impact.2.value': '350+',
+    'landing.impact.2.label': 'அவசர எச்சரிக்கைகள் தூண்டப்பட்டன',
+    'landing.impact.3.value': '98%',
+    'landing.impact.3.label': 'பயனர் திருப்தி விகிதம்',
+    'landing.impact.4.value': '15+',
+    'landing.impact.4.label': 'மருத்துவமனை கூட்டாளிகள்',
+
+    // CTA
+    'landing.cta.title': 'அறிகுறிகள் பேசும் வரை காத்திருக்காதீர்கள்',
+    'landing.cta.subtitle': '2 நிமிட இதய அபாய மதிப்பீட்டை எடுத்து உங்கள் உயிரைக் காப்பாற்றக்கூடிய அறிவுடன் உங்களை வலுப்படுத்திக் கொள்ளுங்கள்.',
+    'landing.cta.button': 'இலவச மதிப்பீட்டை இப்போதே தொடங்கவும்',
+
     'step.1': 'மருத்துவ வரலாறு',
     'step.2': 'தற்போதைய அறிகுறிகள்',
     'step.3': 'அபாய கணக்கீடு',
