@@ -167,7 +167,7 @@ const LandingPage = ({ onStartAssessment }: LandingPageProps) => {
               <PulsingHeart size={48} className="hidden md:block opacity-70" />
             </motion.div>
           </motion.div>
-        </div>
+        </motion.div>
 
         <WaveBackground />
       </section>
