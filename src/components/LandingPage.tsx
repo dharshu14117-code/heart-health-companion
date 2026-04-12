@@ -1,6 +1,7 @@
 import { useLanguage } from '@/contexts/LanguageContext';
 import { t } from '@/lib/i18n';
-import { motion } from 'framer-motion';
+import { motion, useScroll, useTransform } from 'framer-motion';
+import { useRef } from 'react';
 import {
   Heart, Activity, ShieldCheck, Users, ClipboardList, Stethoscope,
   Hospital, Zap, Download, MessageSquare, BarChart3, MapPin,
@@ -65,30 +66,46 @@ const staggerItem = {
 
 const LandingPage = ({ onStartAssessment }: LandingPageProps) => {
   const { lang } = useLanguage();
+  const heroRef = useRef(null);
+  const { scrollYProgress } = useScroll({ target: heroRef, offset: ['start start', 'end start'] });
+
+  const blobY1 = useTransform(scrollYProgress, [0, 1], [0, -120]);
+  const blobY2 = useTransform(scrollYProgress, [0, 1], [0, -80]);
+  const blobY3 = useTransform(scrollYProgress, [0, 1], [0, -200]);
+  const blobX1 = useTransform(scrollYProgress, [0, 1], [0, 60]);
+  const blobX2 = useTransform(scrollYProgress, [0, 1], [0, -40]);
+  const particleY = useTransform(scrollYProgress, [0, 1], [0, -60]);
+  const textY = useTransform(scrollYProgress, [0, 1], [0, 50]);
+  const heroOpacity = useTransform(scrollYProgress, [0, 0.8], [1, 0]);
 
   return (
     <div className="min-h-screen pt-16">
       {/* Hero */}
-      <section className="relative overflow-hidden py-20 md:py-32">
+      <section ref={heroRef} className="relative overflow-hidden py-20 md:py-32">
         <div className="absolute inset-0 bg-gradient-to-br from-accent via-background to-accent/50" />
-        <FloatingParticles />
+        <motion.div style={{ y: particleY }}>
+          <FloatingParticles />
+        </motion.div>
         <motion.div
           className="absolute top-20 right-10 w-64 h-64 bg-primary/10 rounded-full blur-3xl"
+          style={{ y: blobY1, x: blobX1 }}
           animate={{ scale: [1, 1.2, 1], opacity: [0.3, 0.5, 0.3] }}
           transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut' }}
         />
         <motion.div
           className="absolute bottom-10 left-10 w-48 h-48 bg-primary/5 rounded-full blur-2xl"
-          animate={{ scale: [1, 1.3, 1], x: [0, 20, 0] }}
+          style={{ y: blobY2, x: blobX2 }}
+          animate={{ scale: [1, 1.3, 1] }}
           transition={{ duration: 8, repeat: Infinity, ease: 'easeInOut' }}
         />
         <motion.div
           className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-primary/5 rounded-full blur-3xl"
+          style={{ y: blobY3 }}
           animate={{ scale: [0.8, 1.1, 0.8], rotate: [0, 180, 360] }}
           transition={{ duration: 20, repeat: Infinity, ease: 'linear' }}
         />
 
-        <div className="container mx-auto px-4 relative z-10">
+        <motion.div className="container mx-auto px-4 relative z-10" style={{ y: textY, opacity: heroOpacity }}>
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
@@ -150,7 +167,7 @@ const LandingPage = ({ onStartAssessment }: LandingPageProps) => {
               <PulsingHeart size={48} className="hidden md:block opacity-70" />
             </motion.div>
           </motion.div>
-        </div>
+        </motion.div>
 
         <WaveBackground />
       </section>
