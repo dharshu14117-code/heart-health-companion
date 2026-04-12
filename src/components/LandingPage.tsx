@@ -105,7 +105,7 @@ const LandingPage = ({ onStartAssessment }: LandingPageProps) => {
           transition={{ duration: 20, repeat: Infinity, ease: 'linear' }}
         />
 
-        <div className="container mx-auto px-4 relative z-10">
+        <motion.div className="container mx-auto px-4 relative z-10" style={{ y: textY, opacity: heroOpacity }}>
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
